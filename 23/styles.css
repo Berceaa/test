@@ -1,0 +1,120 @@
+/* Extra styling peste Tailwind (dark gym + glow + cards) */
+
+.hero-gradient{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(900px 500px at 30% 20%, rgba(249,115,22,.22), transparent 55%),
+    radial-gradient(900px 500px at 80% 20%, rgba(250,204,21,.18), transparent 55%),
+    linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.95));
+}
+
+.glass-hero{
+  background: rgba(0,0,0,.48);
+  border: 1px solid rgba(255,255,255,.10);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 25px 80px rgba(0,0,0,.6);
+}
+
+.glass{
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.10);
+  backdrop-filter: blur(10px);
+}
+
+.badge-dot{
+  width:10px;
+  height:10px;
+  border-radius:999px;
+  background: linear-gradient(135deg, #f97316, #facc15);
+  box-shadow: 0 0 0 6px rgba(249,115,22,.12);
+}
+
+.mini-card{
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.mini-top{
+  display:flex;
+  justify-content:space-between;
+  font-weight: 800;
+  font-size: 12px;
+  color: rgba(255,255,255,.75);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.mini-value{
+  margin-top: 10px;
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.mini-meta{
+  margin-top: 6px;
+  color: rgba(255,255,255,.65);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.ring-soft{
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+.service-pill{
+  background: rgba(249,115,22,.12);
+  border: 1px solid rgba(249,115,22,.25);
+  color: rgba(255,255,255,.9);
+  padding: 12px 14px;
+  border-radius: 999px;
+  font-weight: 900;
+  text-align:center;
+  text-transform: uppercase;
+  letter-spacing: .10em;
+  font-size: 12px;
+}
+
+.card-dark{
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.55);
+  transition: transform .18s ease, border-color .18s ease;
+  min-height: 220px;
+}
+
+.card-dark:hover{
+  transform: translateY(-4px);
+  border-color: rgba(249,115,22,.35);
+}
+
+.card-icon{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(249,115,22,.14);
+  border: 1px solid rgba(249,115,22,.22);
+  color: #f97316;
+  font-size: 18px;
+}
+
+.btn-link{
+  display:inline-block;
+  margin-top: 12px;
+  font-weight: 900;
+  color: #f97316;
+  text-decoration: none;
+}
+.btn-link:hover{ text-decoration: underline; }
+
+.contact-card{
+  background: linear-gradient(135deg, rgba(249,115,22,.95), rgba(250,204,21,.70));
+  border-radius: 18px;
+}
